@@ -12,6 +12,10 @@ git commit -m " "
 git branch -M main
 git remote add origin https....
 git push -u origin main
+verify actions
+vim app.py
+return "Experiment 7: Automatic Build on Push Successful!" (change)
+git add,commit,push main
 
 exp3
 app.py, requirements.txt, test_app.py
