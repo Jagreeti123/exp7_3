@@ -1,0 +1,47 @@
+exp7
+
+app.py,requirements.txt,Dockerfile
+mkdir -p .github/workflows
+vim .github/workflows/build.yml
+git config --global user.name "jagreeti"
+git config --global user.email "djagreeti@gmail.com"
+git config --global --list
+git init
+git add .
+git commit -m " "
+git branch -M main
+git remote add origin https....
+git push -u origin main
+
+exp3
+app.py, requirements.txt, test_app.py
+pip install -r requirements.txt
+python app.py
+pip3 install pytest flake8 --break-system-packages
+pytest --version
+flake8 --version
+pytest
+flake8 app.py test_app.py
+mkdir -p .github/workflows
+vim .github/workflows/ci.yml
+git init
+git status
+git add .
+git commit -m " "
+git branch -M main
+git remote add origin https....
+git push -u origin main
+
+exp1
+git init -b main
+git config --global user.name
+git config --global user.email
+git config --globl --list
+vim first.txt
+git add .
+git commit -m ""
+git switch -c develop
+git remote add origin https..
+git push -u origin --all
+git pull origin main
+
