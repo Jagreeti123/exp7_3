@@ -45,3 +45,24 @@ git remote add origin https..
 git push -u origin --all
 git pull origin main
 
+exp2
+sudo apt update
+sudo apt install gh -y
+gh --version
+gh auth login
+gh auth status
+mkdir Experiment2
+git init -b main
+echo "# Experiment 2" > README.md
+git add .
+git commit -m "Initial commit"
+gh repo create Experiment2 --public --source=. --remote=origin --push
+git checkout -b feature/update-readme
+echo "Configured GitHub CLI and VS Code" >> README.md    (changes make)
+git commit -am "Update README"
+git push -u origin feature/update-readme
+gh pr create --base main --title "Update README" --body "Adds setup note" (pull req)
+gh pr list
+gh pr merge --merge
+git checkout main
+git pull origin main
